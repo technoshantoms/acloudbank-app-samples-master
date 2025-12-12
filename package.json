@@ -1,0 +1,39 @@
+{
+  "name": "@revolutionpopuli/revpop-samples",
+  "version": "0.4.5",
+  "description": "Examples of using the blockchain.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --no-deprecation ./index.js",
+    "single": "node --no-deprecation",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint \"**/*.js\" --ignore-pattern node_modules/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Revolution-Populi/revpop-samples.git"
+  },
+  "keywords": [],
+  "author": "Revolution Populi Limited <robert.b.rosenthal@gmail.com>",
+  "contributors": [
+    "Robert Rosenthal <robert.b.rosenthal@gmail.com> (https://github.com/Revolution-Populi)"
+  ],
+  "license": "GPL-3.0",
+  "dependencies": {
+    "@revolutionpopuli/revpopjs": "0.4.11",
+    "axios": "^0.24.0",
+    "browserify-aes": "^1.2.0",
+    "bytebuffer": "^5.0.1",
+    "colors": "^1.4.0",
+    "dotenv": "^8.2.0",
+    "googleapis": "^91.0.0",
+    "mongodb": "^3.5.2",
+    "opn": "^6.0.0",
+    "secure-random": "^1.1.1",
+    "server-destroy": "^1.0.1"
+  },
+  "devDependencies": {
+    "@babel/runtime": "^7.13.10",
+    "eslint": "^6.8.0"
+  }
+}
